@@ -72,8 +72,8 @@ browse in the [wiki](https://github.com/bolliy/ioBroker.sun2000/wiki)
 -->
 ### **WORK IN PROGRESS**
 - (bolliy/claude) Added the `help` message: `sendTo('sun2000.0', 'help')` returns a description for AI agents and script authors (`collected` and `collected.sumDaily` states, surplus control, battery control, TOU windows, feed-in limit, how to act) with links to the wiki.
-- (bolliy) control: Control: new control state `.inverter.x.control.reset` for resetting the inverter 
-- (bolly) added inverter firmware/software version states in `.inverter.x.info`
+- (bolliy) added inverter firmware/software version states in `.inverter.x.info`
+- (bolliy/claude) control: new state `.inverter.x.control.wakeUp`- a wake-up function attempts to wake up the inverter and the battery by performing an inverter reset. 
 
 ### 2.8.0 (2026-11-26)
 * (bolliy) add states for working status of battery packs ([#307](https://github.com/bolliy/ioBroker.sun2000/issues/307))
