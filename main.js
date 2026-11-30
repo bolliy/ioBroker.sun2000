@@ -305,7 +305,7 @@ class Sun2000 extends utils.Adapter {
 
 			// --- Device counts from this.devices ---
 			const inverterCount = this.devices.filter(d => d.driverClass === driverClasses.inverter).length;
-			const emmaCharger = this.devices.filter(d => d.driverClass === driverClasses.emmacharger).length;
+			const emmaCharger = this.devices.filter(d => d.driverClass === driverClasses.emmaCharger).length;
 
 			// --- Integration type as readable string ---
 			const integrationMap = { 0: 'sDongle', 1: 'smartLogger', 2: 'emma' };
