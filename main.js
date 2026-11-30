@@ -181,6 +181,27 @@ class Sun2000 extends utils.Adapter {
 				native: {},
 			});
 		}
+
+		if (item.driverClass == driverClasses.emmaGun) {
+			if (item.index == 0) {
+				await this.extendObject('gun', {
+					type: 'device',
+					common: {
+						name: 'device charging gun',
+					},
+					native: {},
+				});
+			}
+			item.path = `gun.${item.index.toString()}`;
+			await this.extendObject(item.path, {
+				type: 'channel',
+				common: {
+					name: `channel gun ${item.index.toString()}`,
+					role: 'indicator',
+				},
+				native: {},
+			});
+		}
 	}
 
 	async initPath() {
@@ -306,6 +327,7 @@ class Sun2000 extends utils.Adapter {
 			// --- Device counts from this.devices ---
 			const inverterCount = this.devices.filter(d => d.driverClass === driverClasses.inverter).length;
 			const emmaCharger = this.devices.filter(d => d.driverClass === driverClasses.emmaCharger).length;
+			const emmaGun = this.devices.filter(d => d.driverClass === driverClasses.emmaGun).length;
 
 			// --- Integration type as readable string ---
 			const integrationMap = { 0: 'sDongle', 1: 'smartLogger', 2: 'emma' };
@@ -324,6 +346,7 @@ class Sun2000 extends utils.Adapter {
 				integration, // 'sDongle' | 'smartLogger' | 'emma'
 
 				emmaCharger,
+				emmaGun,
 
 				// Device counts and types
 				inverterCount,
@@ -352,7 +375,7 @@ class Sun2000 extends utils.Adapter {
 				scope.setTag('inverterCount', String(payload.inverterCount));
 				scope.setTag('emmaCharger', String(payload.emmaCharger));
 				scope.setTag('modbusProxy', String(payload.modbusProxy));
-
+				scope.setTag('emmaGun', String(payload.emmaGun));
 				Sentry.captureMessage('sun2000.adapterStatistics', 'info');
 			});
 
@@ -825,6 +848,14 @@ class Sun2000 extends utils.Adapter {
 					}
 					//this.log.info(`### state ${id} changed: ${state.val} (ack = ${state.ack})`);
 					emma.instance.control.set(serviceId, state);
+				}
+			}
+			// sun2000.0.charger/gun.control
+			if ((idArray[2] == 'charger' || idArray[2] == 'gun') && idArray[4] == 'control') {
+				const driverClass = idArray[2] == 'gun' ? driverClasses.emmaGun : driverClasses.emmaCharger;
+				const device = this.devices.find(d => d.driverClass == driverClass && d.index == Number(idArray[3]));
+				if (device?.instance?.control) {
+					device.instance.control.set(idArray.slice(5).join('.'), state);
 				}
 			}
 
