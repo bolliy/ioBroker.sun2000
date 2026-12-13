@@ -562,7 +562,7 @@ class Sun2000 extends utils.Adapter {
 						duration: 0,
 						modbusId: 0,
 						meter: true,
-						testMode: false,
+						testMode: true,
 						driverClass: driverClasses.emma,
 					});
 				}
