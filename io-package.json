@@ -242,7 +242,7 @@
     "updateInterval": 20,
     "sd_active": false,
     "sDongleId": "100",
-    "timeout": 10000,
+    "timeout": 15000,
     "delay": 0,
     "connectDelay": 5000,
     "autoAdjust": false,

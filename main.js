@@ -372,8 +372,8 @@ class Sun2000 extends utils.Adapter {
 				this.settings.modbusDelay = 6000;
 			}
 			this.settings.modbusTimeout = Math.round(info.timeout);
-			if (this.settings.modbusTimeout > 30000) {
-				this.settings.modbusTimeout = 30000;
+			if (this.settings.modbusTimeout > 50000) {
+				this.settings.modbusTimeout = 50000;
 			}
 			if (this.settings.modbusTimeout < 5000) {
 				this.settings.modbusTimeout = 5000;
@@ -425,6 +425,17 @@ class Sun2000 extends utils.Adapter {
 			if (this.config.updateInterval < newHighInterval) {
 				this.logger.info(`The interval is too small. The value has been changed on ${newHighInterval} sec.`);
 				//this.logger.warn('Please check your configuration!');
+			}
+			//sDongle with multiple inverters: the timeout must be at least 20 sec
+			if (this.settings.integration === 0) {
+				const minTimeout = this.settings.modbusIds.length > 1 ? 20000 : 15000;
+				if (this.settings.modbusTimeout < minTimeout) {
+					this.settings.modbusTimeout = minTimeout;
+					this.logger.info(
+						`the modbus timeout is too small with sDongle integration. The value has been changed on ${this.settings.modbusTimeout} ms.`,
+					);
+					await this.setState('info.modbusTimeout', { val: this.settings.modbusTimeout, ack: true });
+				}
 			}
 		}
 		await this.setState('info.modbusUpdateInterval', { val: newHighInterval, ack: true });
