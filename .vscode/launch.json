@@ -2,7 +2,7 @@
   "version": "0.2.0",
   "configurations": [
      {
-           //Terminal 1: dev-server run --noStart
+           //Terminal 1: dev-server run --noStart --listen 0.0.0.0
            //Terminal 2: dev-server upload
            //Terminal 3: 
            //node --inspect=0.0.0.0:9229 .dev-server/default/node_modules/iobroker.sun2000/ --logs --force --loglevel=silly 
