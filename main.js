@@ -428,7 +428,7 @@ class Sun2000 extends utils.Adapter {
 			}
 			//sDongle with multiple inverters: the timeout must be at least 20 sec
 			if (this.settings.integration === 0) {
-				const minTimeout = this.settings.modbusIds.length > 1 ? 20000 : 15000;
+				const minTimeout = this.settings.modbusIds.length > 1 ? 20000 : 10000;
 				if (this.settings.modbusTimeout < minTimeout) {
 					this.settings.modbusTimeout = minTimeout;
 					this.logger.info(
