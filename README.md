@@ -70,6 +70,9 @@ browse in the [wiki](https://github.com/bolliy/ioBroker.sun2000/wiki)
 	### **WORK IN PROGRESS**
 	Add draft entries here while the next release is still being finalized.
 -->
+### **WORK IN PROGRESS**
+- (bolliy) fix: disable test mode in Sun2000 adapter configuration ([#313](https://github.com/bolliy/ioBroker.sun2000/issues/313))
+
 ### 2.8.1 (2026-12-15)
 - (bolliy/claude) Added the `help` message: `sendTo('sun2000.0', 'help')` returns a description for AI agents and script authors (`collected` and `collected.sumDaily` states, surplus control, battery control, TOU windows, feed-in limit, how to act) with links to the wiki.
 - (bolliy) added inverter firmware/software version states in `.inverter.x.info`
