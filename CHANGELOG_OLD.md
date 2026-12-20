@@ -1,4 +1,7 @@
 ## Changelog
+## 2.7.3 (2026-10-06)
+* (bolliy) An incorrect bracket was used when converting the number to an array
+
 ## 2.7.2 (2026-10-04)
 * (bolliy) fix: disabled the adapter install/update pop-up message
 * (bolliy) fix control.externalPower: prevent negative values

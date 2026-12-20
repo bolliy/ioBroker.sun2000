@@ -70,7 +70,7 @@ browse in the [wiki](https://github.com/bolliy/ioBroker.sun2000/wiki)
 	### **WORK IN PROGRESS**
 	Add draft entries here while the next release is still being finalized.
 -->
-### **WORK IN PROGRESS**
+### 2.8.2 (2026-12-20)
 - (bolliy) fix: disable test mode in Sun2000 adapter configuration ([#313](https://github.com/bolliy/ioBroker.sun2000/issues/313))
 
 ### 2.8.1 (2026-12-15)
@@ -92,9 +92,6 @@ browse in the [wiki](https://github.com/bolliy/ioBroker.sun2000/wiki)
 
 ### 2.7.4 (2026-10-22)
 * (bolliy) enhance error messages for Modbus communication and improve error rate calculations
-
-### 2.7.3 (2026-10-06)
-* (bolliy) An incorrect bracket was used when converting the number to an array
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

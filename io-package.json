@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "sun2000",
-    "version": "2.8.1",
+    "version": "2.8.2",
     "news": {
+      "2.8.2": {
+        "en": "fix: disable test mode in Sun2000 adapter configuration ([#313](https://github.com/bolliy/ioBroker.sun2000/issues/313))",
+        "de": "Fix: Testmodus im Sun2000-Adapter deaktivieren ([#313] (https://github.com/bolliy/ioBroker.sun2000/issues/313))",
+        "ru": "исправление: отключите тестовый режим в конфигурации адаптера Sun2000 ([#313] (https://github.com/bolliy/ioBroker.sun2000/issues/313))",
+        "pt": "correção: desative o modo de teste no adaptador Sun2000 ([#313] (https://github.com/bolliy/ioBroker.sun2000/issues/313))",
+        "nl": "oplossing: de testmodus uitschakelen in de configuratie van de Sun2000-adapter ([#313] (https://github.com/bolliy/ioBroker.sun2000/issues/313))",
+        "fr": "correctif : désactiver le mode test dans la configuration Sun2000 ([#313] (https://github.com/bolliy/ioBroker.sun2000/issues/313))",
+        "it": "fix: disabilita la modalità test nella scheda Sun2000 ([#313] (https://github.com/bolliy/ioBroker.sun2000/issues/313))",
+        "es": "fix: deshabilitar el modo de prueba en el adaptador Sun2000 ([#313] (https://github.com/bolliy/ioBroker.sun2000/issues/313))",
+        "pl": "poprawka: wyłącz tryb testowy w konfiguracji adaptera Sun2000 ([#313] (https://github.com/bolliy/ioBroker.sun2000/issues/313))",
+        "uk": "виправлення: вимкнути режим тестування в конфігурації адаптера Sun2000 ([#313] (https://github.com/bolliy/ioBroker.sun2000/issues/313))",
+        "zh-cn": "修复：在 Sun2000 适配器配置中禁用测试模式 ([#313] (https://github.com/bolliy/ioBroker.sun2000/issues/313))"
+      },
       "2.8.1": {
         "en": "Added the `help` message: `sendTo('sun2000.0', 'help')` returns a description for AI agents and script authors (`collected` and `collected.sumDaily` states, surplus control, battery control, TOU windows, feed-in limit, how to act) with links to the wiki.\nadded inverter firmware/software version states in `.inverter.x.info`\ncontrol: new state `.inverter.x.control.wakeUp`- a wake-up function attempts to wake up the inverter and the battery by performing an inverter reset. \nimprove Modbus ID handling (Race Condition)",
         "de": "Die `Hilfe`-Nachricht hinzugefügt: `sendTo ('sun2000.0', 'help') `gibt eine Beschreibung für KI-Agenten und Drehbuchautoren zurück (Status `collected` und `collected.sumDaily`, Überschusskontrolle, TOU-Fenster, Einspeiselimit, wie zu handeln) mit Links zum Wiki.\nInverter-Firmware/Softwareversion in `.inverter.x.info` hinzugefügt\nSteuerung: neuer Zustand `.Inverter.x.Control.WakeUp` — eine Weckfunktion versucht, Inverter und Batterie durch Reset aufzuwecken. \nModbus ID handhaben (Rennbedingung)",
@@ -80,19 +93,6 @@
         "pl": "poprawka: wyłączył wyskakujący komunikat instalacji/aktualizacja adaptera\nfix control.ExternalPower: zapobiegaj wartościom ujemnym",
         "uk": "виправлення: відключено спливаюче повідомлення про встановлення/оновлення адаптера\nвиправлення контролю.externalPower: запобігання негативним значенням",
         "zh-cn": "修复：禁用了适配器安装/更新弹出消息\n修复 control.externalPower：防止负值"
-      },
-      "2.7.1": {
-        "en": "update devDependencies to latest versions\nAllow decimal values for ​​`battery.tou.maximumPowerForChargingFromGrid` and `grid.maximumFeedGridPower`. ([#300](https://github.com/bolliy/ioBroker.sun2000/discussions/300))",
-        "de": "devDependencies auf die neueste Version updaten\nErlauben Sie Dezimalwerte für `Battery.tou.MaximumPowerForChargingFromGrid` und `Grid.MaximumFeedGridPower`. ([#300] (https://github.com/bolliy/ioBroker.sun2000/discussions/300))",
-        "ru": "обновите devDependencies до последних версий\nРазрешите десятичные значения значений «Battery.Tou. максимальная мощность для зарядки от сети» и «Grid.Максимальная мощность питающей сети». ([#300] (https://github.com/bolliy/ioBroker.sun2000/discussions/300))",
-        "pt": "atualize devDependencies para a última\nPermita valores decimais para `battery.tou.maximumPowerForChargingFromGrid` e `grid.maximumFeedGridPower`. ([#300] (https://github.com/bolliy/ioBroker.sun2000/discussions/300))",
-        "nl": "DevDependencies updaten naar de nieuwste versies\nSta decimale waarden toe voor `Battery.tou.MaximumPowerForChargingFromGrid` en `Grid.MaximumFeedGridPower`. ([#300] (https://github.com/bolliy/ioBroker.sun2000/discussions/300))",
-        "fr": "mettre à jour DevDependencies\nAutorisez les décimales pour `Battery.tou.MaximumPowerForChargingFromGrid` et `Grid.MaximumFeedGridPower`. ([#300] (https://github.com/bolliy/ioBroker.sun2000/discussions/300))",
-        "it": "aggiorna devDependencies all'ultima versione\nPermetta valori decimali per `battery.tou.MaximumPowerForChargingFromGrid` e `grid.MaximumFeedGridPower`. ([#300] (https://github.com/bolliy/ioBroker.sun2000/discussions/300))",
-        "es": "actualizar devDependencies a la última versión\nPermitir valores decimales para `Battery.ToU.MaximumPowerForChargingFromGid` y `Grid.MaximumFeedGridPower`. ([#300] (https://github.com/bolliy/ioBroker.sun2000/discussions/300))",
-        "pl": "zaktualizuj DevDependencies do najnowszych wersji\nZezwalaj na wartości dziesiętne dla `Battery.tou.MaximumPowerForChargingFromGrid` i `Grid.MaximumFeedGridPower`. ([#300] (https://github.com/bolliy/ioBroker.sun2000/discussions/300))",
-        "uk": "оновити devDependencies до останніх версій\nДозволити десяткові значення для `Battery.tou.MaximumPowerForChargingFromGrid` та `Grid.MaximumFeedGridPower`. ([#300] (https://github.com/bolliy/ioBroker.sun2000/discussions/300))",
-        "zh-cn": "将开发依赖项更新到最新版本\n允许 “Battery.tou.maximumPowerforChargingFromGrid” 和 “Grid.maximumFeedGridPower” 的十进制值。([#300] (https://github.com/bolliy/ioBroker.sun2000/discussions/300))"
       }
     },
     "titleLang": {
