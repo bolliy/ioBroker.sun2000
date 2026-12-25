@@ -27,7 +27,7 @@
     "node": ">= 22"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
+    "@iobroker/adapter-core": "^3.5.0",
     "javascript-stringify": "^2.1.0",
     "modbus-serial": "^8.0.25",
     "suncalc2": "^1.8.1",
