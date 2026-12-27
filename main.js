@@ -866,7 +866,7 @@ class Sun2000 extends utils.Adapter {
 	 */
 	// handle incoming messages (used by flexcharts script source)
 	onMessage(obj) {
-		if (typeof obj === 'object' && obj.message) {
+		if (typeof obj === 'object') {
 			if (obj?.command === 'help') {
 				if (obj.callback) {
 					this.sendTo(obj.from, obj.command, getHelp(this.namespace), obj.callback);
@@ -874,7 +874,8 @@ class Sun2000 extends utils.Adapter {
 				return;
 			}
 			// support a dedicated command 'statistics' to generate chart data
-			if (obj.command === 'statistics') {
+			/*
+			if (obj.command === 'statistics' && obj.message) {
 				if (this.state.statistics && typeof this.state.statistics.handleFlexMessage === 'function') {
 					this.state.statistics.handleFlexMessage(obj.message, result => {
 						if (obj.callback) this.sendTo(obj.from, obj.command, result, obj.callback);
@@ -883,6 +884,7 @@ class Sun2000 extends utils.Adapter {
 					if (obj.callback) this.sendTo(obj.from, obj.command, { error: 'statistics unavailable' }, obj.callback);
 				}
 			}
+		    */
 		}
 	}
 }
