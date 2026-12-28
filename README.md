@@ -71,6 +71,7 @@ browse in the [wiki](https://github.com/bolliy/ioBroker.sun2000/wiki)
 	Add draft entries here while the next release is still being finalized.
 -->
 ### **WORK IN PROGRESS**
+- (bolliy) update devDependencies
 - (bolliy/claude) feat: add peak shaving functionality ([#314](https://github.com/bolliy/ioBroker.sun2000/issues/314))
 
 ### 2.8.2 (2026-12-20)
