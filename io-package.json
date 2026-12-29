@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "sun2000",
-    "version": "2.8.2",
+    "version": "2.8.3",
     "news": {
+      "2.8.3": {
+        "en": "update devDependencies\nfeat: add peak shaving functionality ([#314](https://github.com/bolliy/ioBroker.sun2000/issues/314))",
+        "de": "devDependencies aktualisieren\nfeat: Peak-Shaving-Funktion hinzufügen ([#314] (https://github.com/bolliy/ioBroker.sun2000/issues/314))",
+        "ru": "обновить зависимости разработчиков\nподвиг: добавьте максимальную функциональность бритья ([#314] (https://github.com/bolliy/ioBroker.sun2000/issues/314))",
+        "pt": "atualizar devDependencies\nfeat: adicione o recurso de barbear máximo ([#314] (https://github.com/bolliy/ioBroker.sun2000/issues/314))",
+        "nl": "DeV-afhankelijkheden bijwerken\nprestatie: voeg een piekscheerfunctie toe ([#314] (https://github.com/bolliy/ioBroker.sun2000/issues/314))",
+        "fr": "mettre à jour DevDependencies\nexploit : ajouter la fonction Peak Shaving ([#314] (https://github.com/bolliy/ioBroker.sun2000/issues/314))",
+        "it": "aggiorna DevDependences\nfeat: aggiungere il peak shaving ([#314] (https://github.com/bolliy/ioBroker.sun2000/issues/314))",
+        "es": "actualizar devDependencies\nhazaña: añadir la mejor función de afeitado ([#314] (https://github.com/bolliy/ioBroker.sun2000/issues/314))",
+        "pl": "zaktualizuj DevDependencies\nfeat: dodaj szczytową funkcjonalność golenia ([#314] (https://github.com/bolliy/ioBroker.sun2000/issues/314))",
+        "uk": "оновити DevЗалежності\nfeat: додайте максимальну функціональність гоління ([#314] (https://github.com/bolliy/ioBroker.sun2000/issues/314))",
+        "zh-cn": "更新开发依赖关系\n壮举：添加调峰功能 ([#314] (https://github.com/bolliy/ioBroker.sun2000/issues/314))"
+      },
       "2.8.2": {
         "en": "fix: disable test mode in Sun2000 adapter configuration ([#313](https://github.com/bolliy/ioBroker.sun2000/issues/313))",
         "de": "Fix: Testmodus im Sun2000-Adapter deaktivieren ([#313] (https://github.com/bolliy/ioBroker.sun2000/issues/313))",
@@ -80,19 +93,6 @@
         "pl": "Podczas konwersji liczby na tablicę użyto nieprawidłowego nawiasu",
         "uk": "Неправильна дужка була використана при перетворенні числа в масив",
         "zh-cn": "将数字转换为数组时使用了错误的括号"
-      },
-      "2.7.2": {
-        "en": "fix: disabled the adapter install/update pop-up message\nfix control.externalPower: prevent negative values",
-        "de": "Fix: Popup-Meldung zum Adapter-Installation/Update deaktiviert\nfix Control.ExternalPower: Negative Werte vermeiden",
-        "ru": "исправлено: отключено всплывающее сообщение об установке/обновлении адаптера\nисправить Control.ExternalPower: предотвратить отрицательные значения",
-        "pt": "correção: desativou o pop-up de instalação/atualização\nfix control.externalPower: evite valores negativos",
-        "nl": "oplossing: het pop-upbericht voor het installeren/updaten van de adapter uitgeschakeld\nfix Control.ExternalPower: voorkom negatieve waarden",
-        "fr": "fix : message contextuel d'installation/mise à jour de l'adaptateur désactivé\nfix Control.ExternalPower : évitez les valeurs négatives",
-        "it": "fix: disabilitato il pop-up di installazione/aggiornamento\nfix Control.externalPower: evita valori negativi",
-        "es": "solución: desactivó el mensaje emergente Install/Update del adaptador\nfix Control.ExternalPower: evitar valores negativos",
-        "pl": "poprawka: wyłączył wyskakujący komunikat instalacji/aktualizacja adaptera\nfix control.ExternalPower: zapobiegaj wartościom ujemnym",
-        "uk": "виправлення: відключено спливаюче повідомлення про встановлення/оновлення адаптера\nвиправлення контролю.externalPower: запобігання негативним значенням",
-        "zh-cn": "修复：禁用了适配器安装/更新弹出消息\n修复 control.externalPower：防止负值"
       }
     },
     "titleLang": {

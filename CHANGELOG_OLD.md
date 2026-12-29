@@ -1,4 +1,7 @@
 ## Changelog
+## 2.7.4 (2026-10-22)
+* (bolliy) enhance error messages for Modbus communication and improve error rate calculations
+
 ## 2.7.3 (2026-10-06)
 * (bolliy) An incorrect bracket was used when converting the number to an array
 
